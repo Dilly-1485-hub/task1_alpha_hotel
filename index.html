@@ -1,51 +1,387 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Alpha Hotel</title>
+
+    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .offer-banner {
+            background-color: #fff0d9;
+            color: brown;
+            padding: 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- Lottie Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"
+            defer></script>
+
+    <!-- External JavaScript -->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <h1>Alpha Hotel</h1>
-        <p>Welcome to Alpha Hotel</p>
-    </header>
-
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">Menu</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-    </nav>
-
-    <h2>Our Food Menu</h2>
-
-    <div class="menu">
-
-        <div class="item">
-            <h3>Chicken Biryani</h3>
-            <p>Price: ₹180</p>
-            <button>Order Now</button>
-        </div>
-
-        <div class="item">
-            <h3>Veg Noodles</h3>
-            <p>Price: ₹100</p>
-            <button>Order Now</button>
-        </div>
-
-        <div class="item">
-            <h3>Chicken Noodles</h3>
-            <p>Price: ₹150</p>
-            <button>Order Now</button>
-        </div>
-
+    <!-- Offer Banner -->
+    <div class="offer-banner">
+        Special Offer! Enjoy delicious food at Alpha Hotel.
     </div>
 
-    <footer>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            Alpha Hotel
+        </div>
+
+        <p>Welcome to Alpha Hotel</p>
+
+        <!-- Inline CSS demonstration -->
+        <h2 style="color: white;">Taste the Happiness!</h2>
+
+        <div id="lottieAnimation"></div>
+
+        <!-- Inline JavaScript demonstration -->
+        <button onclick="alert('Welcome to Alpha Hotel!')">
+            Welcome
+        </button>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#menu"><i class="fa-solid fa-utensils"></i> Menu</a>
+        <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+        <a href="#media"><i class="fa-solid fa-photo-film"></i> Media</a>
+        <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+    </nav>
+
+    <!-- Hero Section: Grid Layout 1 -->
+    <section class="hero three-column" id="home">
+
+        <div class="left">
+            <h2>Alpha Hotel</h2>
+            <p>Fresh food, happy moments!</p>
+        </div>
+
+        <div class="middle">
+            <h2>Delicious Food</h2>
+            <p>Enjoy tasty food with your family and friends.</p>
+        </div>
+
+        <div class="right">
+            <a href="#menu" class="hero-btn">Explore Menu</a>
+        </div>
+
+    </section>
+
+    <!-- Food Menu -->
+    <section id="menu" class="section">
+
+        <h2>Our Food Menu</h2>
+
+        <div class="card-grid">
+
+            <div class="card">
+                <i class="fa-solid fa-bowl-food food-icon"></i>
+                <h3>Chicken Biryani</h3>
+                <p>Delicious spicy chicken biryani.</p>
+                <p class="price">₹180</p>
+                <button class="order-btn" data-item="Chicken Biryani">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-bowl-rice food-icon"></i>
+                <h3>Veg Noodles</h3>
+                <p>Fresh vegetable noodles.</p>
+                <p class="price">₹100</p>
+                <button class="order-btn" data-item="Veg Noodles">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-bowl-food food-icon"></i>
+                <h3>Chicken Noodles</h3>
+                <p>Hot and delicious chicken noodles.</p>
+                <p class="price">₹150</p>
+                <button class="order-btn" data-item="Chicken Noodles">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-pizza-slice food-icon"></i>
+                <h3>Pizza</h3>
+                <p>Cheesy and tasty pizza.</p>
+                <p class="price">₹200</p>
+                <button class="order-btn" data-item="Pizza">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-burger food-icon"></i>
+                <h3>Burger</h3>
+                <p>Fresh and crispy burger.</p>
+                <p class="price">₹120</p>
+                <button class="order-btn" data-item="Burger">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-mug-hot food-icon"></i>
+                <h3>Cold Coffee</h3>
+                <p>Refreshing cold coffee.</p>
+                <p class="price">₹80</p>
+                <button class="order-btn" data-item="Cold Coffee">
+                    Order Now
+                </button>
+            </div>
+
+        </div>
+
+        <p id="orderMessage"></p>
+
+    </section>
+
+    <!-- Internal JavaScript demonstration -->
+    <section class="section">
+        <h2>Special Offer</h2>
+
+        <p>Get exciting offers at Alpha Hotel!</p>
+
+        <button onclick="showOffer()">
+            View Offer
+        </button>
+    </section>
+
+    <!-- About Section: Grid Layout 2 -->
+    <section id="about" class="section">
+
+        <h2>About Alpha Hotel</h2>
+
+        <div class="dashboard">
+
+            <aside class="sidebar">
+                <h3>Quick Links</h3>
+                <p><a href="#menu">Our Menu</a></p>
+                <p><a href="#media">Our Videos</a></p>
+                <p><a href="#contact">Contact Us</a></p>
+            </aside>
+
+            <div class="main-content">
+                <h3>Our Story</h3>
+                <p>
+                    Alpha Hotel provides delicious food
+                    with fresh ingredients and excellent
+                    service. We want every customer to
+                    enjoy a happy dining experience.
+                </p>
+            </div>
+
+            <aside class="right-panel">
+                <h3>Today's Special</h3>
+                <p>Chicken Biryani</p>
+                <p>Special Price: ₹180</p>
+            </aside>
+
+        </div>
+
+    </section>
+
+    <!-- Audio Section -->
+    <section class="section" id="media">
+
+        <h2>Restaurant Music</h2>
+
+        <p>Listen to our restaurant background music.</p>
+
+        <audio id="backgroundMusic" controls loop>
+            <source src="audio.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <br><br>
+
+        <button id="musicButton" type="button">
+            <i class="fa-solid fa-music"></i> Turn Music On
+        </button>
+
+    </section>
+
+    <!-- Video Section -->
+    <section class="section">
+
+        <h2>Food Preparation Video</h2>
+
+        <video controls width="500"
+               poster="sketch.jpg">
+
+            <source src="video.mp4"
+                    type="video/mp4">
+
+            Your browser does not support video.
+        </video>
+
+    </section>
+
+    <!-- YouTube Video -->
+    <section class="section">
+
+        <h2>Watch Our Food Video</h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="Alpha Hotel Food Video"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+    <!-- Google Maps -->
+    <section class="section">
+
+        <h2>Find Our Location</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=restaurants&output=embed"
+            width="600"
+            height="350"
+            title="Restaurant location map"
+            loading="lazy">
+        </iframe>
+
+        <p>Replace the map search with your actual hotel address.</p>
+
+    </section>
+
+    <!-- CSS Grid Layout 3 -->
+    <section class="section">
+
+        <h2>Why Choose Alpha Hotel?</h2>
+
+        <div class="card-grid">
+
+            <div class="card">
+                <i class="fa-solid fa-leaf food-icon"></i>
+                <h3>Fresh Food</h3>
+                <p>Fresh ingredients every day.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-clock food-icon"></i>
+                <h3>Quick Service</h3>
+                <p>Fast and friendly service.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-star food-icon"></i>
+                <h3>Quality</h3>
+                <p>Quality food and great taste.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-heart food-icon"></i>
+                <h3>Customer Care</h3>
+                <p>We care about our customers.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-hand-holding-dollar food-icon"></i>
+                <h3>Affordable</h3>
+                <p>Delicious food at good prices.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-utensils food-icon"></i>
+                <h3>Best Taste</h3>
+                <p>Enjoy every bite.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Customer Interaction -->
+    <section class="section">
+
+        <h2>Welcome Customer</h2>
+
+        <p>Tell us your name to receive a welcome message.</p>
+
+        <button id="nameButton">
+            Enter Your Name
+        </button>
+
+        <p id="customerMessage"></p>
+
+    </section>
+
+    <!-- Left Centre Right Alignment -->
+    <section class="section">
+
+        <h2>Our Services</h2>
+
+        <div class="alignment-demo">
+            <div class="left-box">LEFT</div>
+            <div class="center-box">CENTRE</div>
+            <div class="right-box">RIGHT</div>
+        </div>
+
+    </section>
+
+    <!-- Contact and Footer -->
+    <footer id="contact">
+
+        <h2>Alpha Hotel</h2>
+
         <p>Thank you for visiting Alpha Hotel!</p>
+
+        <p>
+            <i class="fa-solid fa-phone"></i>
+            Contact: 9876543210
+        </p>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+
+        <p>© 2026 Alpha Hotel. All Rights Reserved.</p>
+
     </footer>
+
+    <!-- Back to Top -->
+    <button id="topButton" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
 
 </body>
 </html>

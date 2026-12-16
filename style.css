@@ -1,58 +1,357 @@
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial;
+    font-family: 'Poppins', Arial, sans-serif;
     margin: 0;
-    background-color: lightyellow;
+    background-color: #fff8e7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(135deg, brown, #a0522d);
+    color: white;
+    padding: 30px 20px;
     text-align: center;
 }
 
-header {
-    background-color: tomato;
-    color: white;
-    padding: 20px;
+.logo {
+    font-size: 35px;
+    font-weight: bold;
 }
+
+#lottieAnimation {
+    width: 180px;
+    height: 180px;
+    margin: 10px auto;
+}
+
+/* Offer Banner */
+
+.offer-banner {
+    border-radius: 0;
+}
+
+/* Navigation */
 
 nav {
     background-color: black;
     padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 20px;
+    font-weight: 500;
+    transition: 0.3s;
 }
 
-h2 {
-    color: brown;
-    margin-top: 30px;
+nav a:hover {
+    color: orange;
 }
 
-.menu {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin: 30px;
-}
+/* Buttons */
 
-.item {
-    background-color: white;
-    padding: 20px;
-    width: 200px;
-    border: 1px solid gray;
-    border-radius: 10px;
-}
-
-button {
+button,
+.hero-btn {
     background-color: brown;
     color: white;
-    padding: 10px;
+    padding: 12px 22px;
     border: none;
+    border-radius: 7px;
     cursor: pointer;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    transition: all 0.3s ease;
 }
+
+button:hover,
+.hero-btn:hover {
+    background-color: #7c2d12;
+    transform: translateY(-3px);
+}
+
+/* Sections */
+
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: brown;
+    margin-bottom: 25px;
+}
+
+/* Hero Section - Grid Layout 1 */
+
+.hero {
+    padding: 45px 25px;
+    background: linear-gradient(120deg, #f3c18a, #fff0d9);
+    min-height: 220px;
+}
+
+.three-column {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    gap: 16px;
+}
+
+.left {
+    justify-self: start;
+}
+
+.middle {
+    justify-self: center;
+    text-align: center;
+}
+
+.right {
+    justify-self: end;
+}
+
+/* Food Menu - Grid Layout 3 */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+    padding: 25px 18px;
+    border: 1px solid #e5d5c4;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: brown;
+}
+
+.food-icon {
+    color: brown;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #8b4513;
+}
+
+/* Order Message */
+
+#orderMessage {
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Dashboard - Grid Layout 2 */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 240px;
+    grid-template-areas: "sidebar main right";
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: left;
+}
+
+.sidebar {
+    grid-area: sidebar;
+}
+
+.main-content {
+    grid-area: main;
+}
+
+.right-panel {
+    grid-area: right;
+}
+
+.sidebar,
+.main-content,
+.right-panel {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e5d5c4;
+}
+
+.sidebar a {
+    color: brown;
+    text-decoration: none;
+}
+
+/* Media */
+
+audio {
+    width: min(90%, 400px);
+}
+
+video,
+iframe {
+    max-width: 100%;
+    border-radius: 10px;
+    border: none;
+}
+
+/* Alignment Practice */
+
+.alignment-demo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.alignment-demo > div {
+    padding: 18px;
+    background-color: #e2c7a9;
+    border-radius: 8px;
+}
+
+.left-box {
+    justify-self: start;
+}
+
+.center-box {
+    justify-self: center;
+}
+
+.right-box {
+    justify-self: end;
+}
+
+/* Footer */
 
 footer {
     background-color: black;
     color: white;
-    padding: 15px;
+    padding: 30px;
     margin-top: 30px;
+    text-align: center;
+}
+
+.social-icons {
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icons i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: orange;
+    transform: scale(1.2);
+}
+
+/* Back To Top Button */
+
+#topButton {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    z-index: 1001;
+}
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "main"
+            "sidebar"
+            "right";
+    }
+
+    .three-column {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .left,
+    .middle,
+    .right {
+        justify-self: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 25px 12px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .alignment-demo {
+        grid-template-columns: 1fr;
+    }
+
+    .left-box,
+    .center-box,
+    .right-box {
+        justify-self: stretch;
+        text-align: center;
+    }
+
+    #topButton {
+        right: 12px;
+        bottom: 12px;
+    }
 }
